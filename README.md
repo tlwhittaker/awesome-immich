@@ -39,6 +39,7 @@
 - [Immich Kiosk](https://github.com/damongolding/immich-kiosk) - Lightweight slideshow to run on kiosk devices and browsers.
 - [Immich Android TV](https://github.com/giejay/Immich-Android-TV) - Unofficial Immich Android TV app.
 - [Immich Gallery](https://github.com/mensadilabs/Immich-Gallery) - Native Apple TV app with grid view, people recognition, albums, slideshow mode, and multi-user support.
+- [Foldergram](https://github.com/foldergram/foldergram) - Browse Immich albums and folders in an Instagram-style photo and video feed through a read-only API connection.
 
 ## Optimization
 
