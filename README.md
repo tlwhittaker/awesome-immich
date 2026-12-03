@@ -48,6 +48,7 @@
 ## Sharing
 
 - [Immich Public Proxy](https://github.com/alangrainger/immich-public-proxy) - Share your Immich photos and albums in a safe way without exposing your Immich instance to the public.
+- [Immich Public Proxy (Go)](https://github.com/danibram/immich-proxy-go) - Self-hosted proxy for Immich share links with a photo and video gallery, guest uploads, and bulk ZIP downloads.
 - [Immich Drop Uploader](https://github.com/Nasogaa/immich-drop) - A tiny, zero-login web app for collecting photos/videos from anyone into your Immich server.
 - [Immich Book](https://github.com/ch1bo/immich-book) - Create beautiful photo books from your Immich albums.
   
