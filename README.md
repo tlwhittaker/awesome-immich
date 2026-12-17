@@ -40,6 +40,7 @@
 - [Immich Kiosk](https://github.com/damongolding/immich-kiosk) - Lightweight slideshow to run on kiosk devices and browsers.
 - [Immich Android TV](https://github.com/giejay/Immich-Android-TV) - Unofficial Immich Android TV app.
 - [Immich Gallery](https://github.com/mensadilabs/Immich-Gallery) - Native Apple TV app with grid view, people recognition, albums, slideshow mode, and multi-user support.
+- [Atrium](https://github.com/neoscaler/atrium) - Native Android photo frame and screensaver for tablets: a real DreamService, the slideshow started by the system when docked, and direct Immich API access with no WebView or companion server. Album stories, memories, videos, photo details and a night clock.
 
 ## Optimization
 
