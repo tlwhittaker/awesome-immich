@@ -14,6 +14,7 @@
 - [Sharing](#sharing)
 - [Distribution](#distribution)
 - [Home Automation](#home-automation)
+- [Guides](#guides)
   
 ## CLI Tools
 
@@ -60,6 +61,10 @@
 ## Home Automation
 
 - [Immich Home Assistant](https://github.com/outadoc/immich-home-assistant) - Home Assistant component to display random pictures from your Immich library on dashboards and smart displays.
+
+## Guides
+
+- [Immich backup: what to save to keep your photos](https://www.priviy.com/en/blog/immich-backup) - Why backing up only the upload folder is not enough: the PostgreSQL database holds albums, faces and shared links, so a restore needs both.
 
 ## Contributing
 
