@@ -29,6 +29,7 @@
 ## Media Management
 
 - [Immich Power Tools](https://github.com/varun-raj/immich-power-tools) - Power tools for organizing your Immich library.
+- [EncoX](https://encox.app) - Native Apple Silicon Mac, iPhone, and iPad (26.6+) utility that converts legacy camera AVI, MJPEG, MTS, and MKV files into standard MP4s for QuickTime and Apple Photos.
 - [Immich Face To Album](https://github.com/romainrbr/immich-face-to-album) - Sync all photos belonging to one or more detected faces into an existing Immich album
 - [Immich MediaKit](https://github.com/RazgrizHsu/immich-mediakit) - Extension toolkit enabling advanced management capabilities through AI-powered similarity detection and duplicate management.
 - [Immich Auto Stack](https://github.com/tenekev/immich-auto-stack) - Python script that automatically stacks together photos based on configurable criteria like filename and capture time.
