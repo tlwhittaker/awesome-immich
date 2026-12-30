@@ -22,6 +22,7 @@
 
 ## Import/Export Tools
 
+- [ExportFixer](https://tanglement.ai/export-fixer/?utm_source=awesome-immich&utm_medium=directory&utm_campaign=visitors-1229) - Browser tool that writes the dates and GPS from Google Takeout, Snapchat Memories and iCloud export sidecar files back into photos and videos before you import them; nothing is uploaded. Commercial: 500 files free, then $9.99 once.
 - [Lightroom Publisher: mi.Immich.Publisher](https://github.com/midzelis/mi.Immich.Publisher) - Lightroom plugin to publish photos from Lightroom collections to Immich albums.
 - [Lightroom Immich Plugin: lrc-immich-plugin](https://github.com/bmachek/lrc-immich-plugin) - Lightroom plugin to publish and export photos from Lightroom to Immich. Import from Immich to Lightroom is also supported.
 - [Obsidian Immich Picker](https://github.com/eikowagenknecht/obsidian-immich-picker) - Obsidian plugin to browse and insert photos from your Immich library into notes.
